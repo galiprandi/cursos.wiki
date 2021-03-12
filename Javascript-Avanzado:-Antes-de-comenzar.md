@@ -12,9 +12,19 @@
 
 * Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
-* Visual Studio Code [¿cómo?](https://code.visualstudio.com/download)
+* Visual Studio Code + Extenciones [¿cómo?](https://code.visualstudio.com/download)
 
   - [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+
+  - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+
+  - [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+  - [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode)
+
+  - [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+
+  - [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
 * Node y NPM [¿cómo?](https://nodejs.org/es/download/)
 
