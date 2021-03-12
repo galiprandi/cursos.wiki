@@ -12,4 +12,11 @@
 
 * Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
-* Visual Studio Code [¿cómo?](https://code.visualstudio.com/download) 
+* Visual Studio Code [¿cómo?](https://code.visualstudio.com/download)
+
+    - Extenciones Recomendadas:
+
+* Node y NPM [¿cómo?](https://nodejs.org/es/download/)
+
+* Google Chrome y Firefox Dev [¿cómo?](https://www.mozilla.org/es-AR/firefox/developer/)
+
