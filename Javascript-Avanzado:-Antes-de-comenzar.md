@@ -1,18 +1,18 @@
 # Curso de Javascript Avanzado
 
-## Requisitos previos al cursado
+Requisitos previos al cursado
 
-## Equipamiento:
+### Equipamiento:
 
-* Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar son solvencia el software abajo requerido.
+- Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar son solvencia el software abajo requerido.
 
-## Software y configuraciones:
+### Software y configuraciones:
 
-* Cuenta válida de Github.com [¿cómo?](https://github.com/join)
+- Cuenta válida de Github.com [¿cómo?](https://github.com/join)
 
-* Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+- Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
-* Visual Studio Code + Extenciones [¿cómo?](https://code.visualstudio.com/download)
+- Visual Studio Code + Extenciones [¿cómo?](https://code.visualstudio.com/download)
 
   - [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 
@@ -26,7 +26,6 @@
 
   - [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
-* Node y NPM [¿cómo?](https://nodejs.org/es/download/)
+- Node y NPM [¿cómo?](https://nodejs.org/es/download/)
 
-* Google Chrome y Firefox Dev [¿cómo?](https://www.mozilla.org/es-AR/firefox/developer/)
-
+- Google Chrome y Firefox Dev [¿cómo?](https://www.mozilla.org/es-AR/firefox/developer/)
