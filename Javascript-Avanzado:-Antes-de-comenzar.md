@@ -4,12 +4,12 @@
 
 ## Equipamiento:
 
-+ Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar son solvencia el software abajo requerido.
+* Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar son solvencia el software abajo requerido.
 
 ## Software y configuraciones:
 
-+ Cuenta válida de Github.com [¿cómo?](https://github.com/join)
+* Cuenta válida de Github.com [¿cómo?](https://github.com/join)
 
-+ Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+* Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
-+ 
+* Visual Studio Code [¿cómo?](https://code.visualstudio.com/download) 
