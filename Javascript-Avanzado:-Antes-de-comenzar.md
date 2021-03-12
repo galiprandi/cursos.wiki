@@ -14,7 +14,7 @@
 
 * Visual Studio Code [¿cómo?](https://code.visualstudio.com/download)
 
-    - Extenciones Recomendadas:
+    ### Extenciones Recomendadas:
 
 * Node y NPM [¿cómo?](https://nodejs.org/es/download/)
 
