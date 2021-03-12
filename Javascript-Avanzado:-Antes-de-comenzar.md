@@ -14,9 +14,7 @@
 
 * Visual Studio Code [¿cómo?](https://code.visualstudio.com/download)
 
-    Extenciones Recomendadas:
-
-      - [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+  - [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 
 * Node y NPM [¿cómo?](https://nodejs.org/es/download/)
 
