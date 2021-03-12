@@ -8,6 +8,8 @@
 
 ## Software y configuraciones:
 
-+ Cuenta válida de Github.com (https://github.com/join)
++ Cuenta válida de Github.com [¿cómo?](https://github.com/join)
 
-+ Git instalado y debidamente configurado [>>>](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
++ Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+
++ 
