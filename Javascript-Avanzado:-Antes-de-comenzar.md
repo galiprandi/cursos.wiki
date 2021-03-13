@@ -10,6 +10,8 @@ Requisitos previos al cursado
 
 - Cuenta válida de Github.com [¿cómo?](https://github.com/join)
 
+  _Verificar que la configuración de git permita publicar y clonar repositorios_
+
 - Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
 - Visual Studio Code + Extenciones [¿cómo?](https://code.visualstudio.com/download)
