@@ -8,9 +8,7 @@ Requisitos previos al cursado
 
 ### Software y configuraciones:
 
-- Cuenta válida de Github.com [¿cómo?](https://github.com/join)
-
-  _Verificar que la configuración de git permita publicar y clonar repositorios_
+- Cuenta válida de Github.com [¿cómo?](https://github.com/join) _(que permita publicar y clonar repositorios)_
 
 - Git instalado y debidamente configurado [¿cómo?](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 
