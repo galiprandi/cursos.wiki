@@ -4,7 +4,7 @@ Requisitos previos al cursado
 
 ### Equipamiento:
 
-- Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar son solvencia el software abajo requerido.
+- Laptop: Es necesario contarcon una computadora portátil con capacidad para ejecutar con solvencia el software abajo requerido.
 
 ### Software y configuraciones:
 
