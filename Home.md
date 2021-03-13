@@ -2,4 +2,4 @@
 
 ## Curso de Javascript
 
-- Antes de comenzar [leer...](Javascript-Avanzado:-Antes-de-comenzar.md)
+- Antes de comenzar [Leer..](https://github.com/galiprandi/cursos/wiki/Javascript-Avanzado:-Antes-de-comenzar)
