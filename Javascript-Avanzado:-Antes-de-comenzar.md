@@ -14,6 +14,8 @@ Requisitos previos al cursado
 
 - Visual Studio Code + Extenciones [¿cómo?](https://code.visualstudio.com/download)
 
+  - [Live Share Extension Pack](https://ed.team/blog/comparte-tu-codigo-y-colabora-en-tiempo-real-con-visual-studio-code)
+
   - [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 
   - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
